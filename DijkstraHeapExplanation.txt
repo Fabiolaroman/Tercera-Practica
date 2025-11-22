@@ -1,0 +1,18 @@
+Uso de montículos (min-heaps) en el algoritmo de Dijkstra
+
+El algoritmo de Dijkstra necesita elegir repetidamente el vértice con la 
+distancia provisional más pequeña. Para hacer esto de forma eficiente se 
+utiliza un montículo mínimo (min-heap), también conocido como cola de prioridad.
+
+Un min-heap permite:
+1. Obtener el nodo con menor distancia en O(log n).
+2. Insertar nuevas distancias en O(log n).
+3. Actualizar la distancia de un nodo (operación decrease-key).
+
+Usando un montículo, la complejidad de Dijkstra pasa de O(V^2) a 
+O((V + E) log V), volviéndose mucho más eficiente en grafos grandes.
+
+En resumen:
+El montículo se usa para seleccionar siempre el próximo nodo más cercano 
+de forma rápida y eficiente, lo cual es esencial para el funcionamiento del 
+algoritmo de Dijkstra.
